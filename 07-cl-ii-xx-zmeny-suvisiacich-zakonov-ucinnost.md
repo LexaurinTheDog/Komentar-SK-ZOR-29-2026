@@ -92,6 +92,8 @@ Príklad: Od 17. augusta 2026 jediný spoločník, ktorý odvoláva a vymenúva 
 >
 > „§ 396e
 >
+> Prechodné ustanovenie k úpravám účinným od 17. augusta 2026
+>
 > Konanie, ktoré sa začalo a právoplatne neskončilo do 16. augusta 2026, sa dokončí podľa tohto zákona v znení účinnom do 16. augusta 2026.“.
 
 Čl. III mení Civilný mimosporový poriadok v troch bodoch. Podľa bodu 1 sa v druhej časti vypúšťa štvrtá hlava vrátane nadpisu. Text novely jej obsah neuvádza; vzhľadom na to, že konania vo veciach obchodného registra a ich subsidiárne vzťahy k Civilnému mimosporovému poriadku teraz upravuje čl. I (§ 41 a nasl., § 117 ods. 1), ide o súčasť presunu procesnej úpravy registrových vecí do nového zákona.
@@ -324,6 +326,8 @@ Príklad: Spoločnosť podá registrovému súdu jeden návrh na zmenu sídla, k
 >
 > „§ 40
 >
+> Zodpovednosť notára za škodu
+>
 > (1) Notár zodpovedá za škodu, ktorú spôsobí v súvislosti s výkonom činnosti podľa tohto zákona. Na zodpovednosť notára sa vzťahujú ustanovenia Občianskeho zákonníka.
 >
 > (2) Notár zodpovedá aj za škodu, ktorú v súvislosti s výkonom činnosti podľa tohto zákona spôsobí jeho zamestnanec; zodpovednosť zamestnanca podľa osobitných predpisov tým nie je dotknutá. Spoločníci zodpovedajú za škodu spôsobenú ich zamestnancami spoločne a nerozdielne.
@@ -337,6 +341,8 @@ Príklad: Spoločnosť podá registrovému súdu jeden návrh na zmenu sídla, k
 > 6. Za § 100g sa vkladá § 100h, ktorý vrátane nadpisu znie:
 >
 > „§ 100h
+>
+> Prechodné ustanovenie k úpravám účinným od 17. augusta 2026
 >
 > Rozsah poistenia zodpovednosti za škodu je notár povinný uviesť do súladu s § 12 ods. 1 písm. b) v znení účinnom od 17. augusta 2026 do 28. februára 2027, inak sa má za to, že jeho poistenie zaniklo k 1. marcu 2027.“.
 
@@ -419,6 +425,8 @@ Z formulácie vyplýva, že ostatné konania vo veciach obchodného registra (v�
 > (2) Vzor doložky o autorizácii je uvedený v prílohe č. 3.
 >
 > § 1ac
+>
+> Register autorizácií
 >
 > (1) Komora vedie centrálny register autorizácií (ďalej len „register autorizácií“), ktorý obsahuje advokátom autorizované zmluvy a advokátom autorizované dokumenty.
 >
@@ -511,6 +519,8 @@ Z formulácie vyplýva, že ostatné konania vo veciach obchodného registra (v�
 > 33. Za § 82d sa vkladá § 82e, ktorý vrátane nadpisu znie:
 >
 > „§ 82e
+>
+> Prechodné ustanovenia k úpravám účinným od 17. augusta 2026
 >
 > (1) Spoločnosť s ručením obmedzeným je povinná zosúladiť stav svojho zápisu v obchodnom registri s § 15 ods. 3 v znení účinnom od 17. augusta 2026 do 28. februára 2027, inak nie je od 1. marca 2027 oprávnená poskytovať právne služby na území Slovenskej republiky a advokát, ktorý prostredníctvom tejto spoločnosti vykonáva advokáciu sa 1. marca 2027 stáva advokátom vykonávajúcim advokáciu podľa § 12 ods. 1 písm. a) a súčasne na neho prechádzajú všetky práva a povinnosti vo vzťahu ku klientovi spoločne a nerozdielne s ostatnými spoločníkmi spoločnosti. Komora túto skutočnosť oznámi príslušnému registrovému súdu do 1. júna 2027, ktorý ďalej koná podľa § 68 ods. 6 Obchodného zákonníka.“.
 >
@@ -811,6 +821,8 @@ Príklad: Ak by po zlúčení mala nástupnícka spoločnosť záväzky vyššie
 > 3. Za § 9 sa vkladá § 9a, ktorý vrátane nadpisu znie:
 >
 > „§ 9a
+>
+> Dohoda o plnení úloh nad rozsah pravidelného cvičenia
 >
 > (1) Veliteľ vojenského útvaru môže s vojakom operačných záloh a vojakom pohotovostných záloh uzatvoriť dohodu o plnení úloh nad rozsah pravidelného cvičenia (ďalej len „dohoda o plnení úloh“). Dohoda o plnení úloh musí byť písomná, inak je neplatná.
 >
